@@ -1,1 +1,4 @@
-Welcome to the google-cloud-study wiki!
+考試介紹 資訊
+
+https://medium.com/@forwork0525/%E5%A6%82%E4%BD%95%E6%BA%96%E5%82%99google-cloud-platform%E5%AE%98%E6%96%B9%E9%9B%B2%E7%AB%AF%E6%9E%B6%E6%A7%8B%E5%B8%AB%E8%AD%89%E7%85%A7-40618805018d
+
