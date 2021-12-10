@@ -1,0 +1,1 @@
+https://arki1.com/en/gcp-certifications/professional-cloud-architect
